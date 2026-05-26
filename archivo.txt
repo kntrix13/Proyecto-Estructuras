@@ -1,0 +1,4 @@
+avanzar 10 m
+avanzar 10 m
+girar 90 grd
+fotografiar colinas 'sistema de montañas'
